@@ -16,4 +16,4 @@ The image also includes the `rabbitmq_prometheus` plugin to enable monitoring me
 
 Instead of self hosting `stencila/hub-broker` a RabbitMQ-as-a-service service, such as https://www.cloudamqp.com/ could be used.
 
-Celery [supports several brokers](https://docs.celeryproject.org/en/latest/getting-started/brokers/index.html). Initially we used [Redis](https://redis.io/) because of it's ease of setup.
+Celery [supports several brokers](https://docs.celeryq.dev/en/latest/getting-started/backends-and-brokers/index.html). Initially we used [Redis](https://redis.io/) because of it's ease of setup.
